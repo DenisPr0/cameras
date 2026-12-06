@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-05T12:43:14.532Z",
-  "osm_base": "2026-12-05T12:09:04Z",
-  "count": 151453,
-  "alpr": 149521,
+  "updated": "2026-12-06T12:31:42.980Z",
+  "osm_base": "2026-12-06T12:05:20Z",
+  "count": 151612,
+  "alpr": 149680,
   "speed": 1932,
   "file": "cameras.tsv.gz",
-  "bytes": 2239244,
+  "bytes": 2241502,
   "license": "ODbL 1.0 — © OpenStreetMap contributors"
 }
