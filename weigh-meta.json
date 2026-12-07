@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-11-30T16:36:30.531Z",
-  "osm_base": "2026-11-30T16:11:31Z",
-  "count": 1952,
+  "updated": "2026-12-07T16:34:08.944Z",
+  "osm_base": "2026-12-07T16:17:02Z",
+  "count": 1960,
   "file": "weigh-stations.tsv.gz",
-  "bytes": 28380,
+  "bytes": 28514,
   "license": "ODbL 1.0 — © OpenStreetMap contributors"
 }
