@@ -1,6 +1,6 @@
 # Date camere (generat automat)
 
-Actualizat: 2026-12-25T10:59:42.169Z — 153400 camere (ALPR 151462, viteză 1938).
+Actualizat: 2026-12-26T10:20:17.827Z — 153399 camere (ALPR 151461, viteză 1938).
 
 Format `cameras.tsv.gz` (gzip, TSV): `id, lat, lng, k (a = ALPR, s = viteză), direcție, producător, operator`.
 
